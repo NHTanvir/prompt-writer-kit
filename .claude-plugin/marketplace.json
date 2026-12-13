@@ -1,0 +1,11 @@
+{
+  "name": "prompt-writer-kit",
+  "owner": { "name": "NHTanvir" },
+  "plugins": [
+    {
+      "name": "prompt-writer-kit",
+      "source": "./",
+      "description": "Prompt writer skill with sourced target profiles and an offline prompt linter."
+    }
+  ]
+}

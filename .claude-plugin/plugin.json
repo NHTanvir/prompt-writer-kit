@@ -1,0 +1,8 @@
+{
+  "name": "prompt-writer-kit",
+  "description": "Turns a rough request into one sharp, copyable prompt for Claude, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini, Midjourney, SDXL, Sora and more.",
+  "version": "0.1.0",
+  "author": { "name": "NHTanvir" },
+  "homepage": "https://github.com/NHTanvir/prompt-writer-kit",
+  "license": "MIT"
+}

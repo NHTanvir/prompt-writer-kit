@@ -1,0 +1,42 @@
+{
+  "name": "prompt-writer-kit",
+  "version": "0.1.0",
+  "description": "Markdown agent skill and Node linter that turns rough requests into sharp prompts for AI tools.",
+  "type": "module",
+  "license": "MIT",
+  "author": "NHTanvir",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NHTanvir/prompt-writer-kit.git"
+  },
+  "keywords": [
+    "prompt-engineering",
+    "prompt-lint",
+    "agent-skills",
+    "claude-code",
+    "llm"
+  ],
+  "bin": {
+    "prompt-writer-kit": "bin/prompt-writer-kit.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "skills/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "lint": "biome check . && markdownlint-cli2",
+    "check-profiles": "node bin/prompt-writer-kit.mjs check-profiles",
+    "zip": "node bin/prompt-writer-kit.mjs zip"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "markdownlint-cli2": "0.24.2"
+  }
+}
